@@ -113,6 +113,39 @@ blob_fixups: blob_fixups_user_type = {
         .regex_replace('libqti-perfd-client.so\n', ''),
     'vendor/lib64/libdpps.so': blob_fixup()
         .replace_needed('libtinyxml2.so', 'libtinyxml2-v34.so'),
+    (
+        'system_ext/lib64/lib-imsvt.so',
+        'system_ext/lib64/libwfdcommonutils.so',
+    ): blob_fixup()
+        .replace_needed('libion.so', 'libion_qsecom_shim.system_ext.so'),
+    (
+        'vendor/lib/libacdbloader.so',
+        'vendor/lib/libadsprpc.so',
+        'vendor/lib/libcdsprpc.so',
+        'vendor/lib/libfastcvopt.so',
+        'vendor/lib/libgsl.so',
+        'vendor/lib/libmdsprpc.so',
+        'vendor/lib/libscveCommon.so',
+        'vendor/lib/libsdsprpc.so',
+        'vendor/lib/libvpplibrary.so',
+        'vendor/lib/libwfdcommonutils_proprietary.so',
+        'vendor/lib/libwfdutils_proprietary.so',
+        'vendor/lib64/hw/vendor.qti.hardware.qteeconnector@1.0-impl.so',
+        'vendor/lib64/lib-imsvtcore.so',
+        'vendor/lib64/libQSEEComAPI.so',
+        'vendor/lib64/libadsprpc.so',
+        'vendor/lib64/libcdsprpc.so',
+        'vendor/lib64/libcpion.so',
+        'vendor/lib64/libfastcvopt.so',
+        'vendor/lib64/libgsl.so',
+        'vendor/lib64/libkeymasterdeviceutils.so',
+        'vendor/lib64/libmdsprpc.so',
+        'vendor/lib64/libscveCommon.so',
+        'vendor/lib64/libsdsprpc.so',
+        'vendor/lib64/libsecureui.so',
+        'vendor/lib64/libvpplibrary.so',
+    ): blob_fixup()
+        .replace_needed('libion.so', 'libion_qsecom_shim.so'),
 }  # fmt: skip
 
 module = ExtractUtilsModule(
