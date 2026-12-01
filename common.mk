@@ -389,3 +389,6 @@ PRODUCT_PACKAGES += \
 
 # Inherit from the proprietary files makefile.
 $(call inherit-product, vendor/oneplus/sm7250-common/sm7250-common-vendor.mk)
+
+# Early adbd
+OVERRIDE_PRODUCT_COMPRESSED_APEX := false
