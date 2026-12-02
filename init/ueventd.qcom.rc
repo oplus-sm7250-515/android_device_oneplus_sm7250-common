@@ -46,6 +46,8 @@ firmware_directories /vendor/firmware_mnt/image/
 /dev/dma_heap/qcom,secure-pixel     0440   system     graphics
 /dev/dma_heap/qcom,adsp             0440   system     graphics
 /dev/dma_heap/qcom,secure-cdsp      0440   system     graphics
+/dev/dma_heap/qcom,qseecom          0664   system     system
+/dev/dma_heap/qcom,qseecom-ta       0664   system     system
 /dev/membuf               0664   system     system
 /dev/rtc0                 0660   system     system
 /dev/smd0                 0660   system     system
