@@ -279,7 +279,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_SHIPPING_API_LEVEL := 31
 
 PRODUCT_PACKAGES += \
-    android.hardware.configstore@1.1-service \
     vndservice \
     vndservicemanager
 
