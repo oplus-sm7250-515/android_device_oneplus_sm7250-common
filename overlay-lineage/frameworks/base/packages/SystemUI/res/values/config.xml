@@ -5,7 +5,4 @@
 -->
 <resources>
 
-    <!-- Color of the UDFPS Pressed view -->
-    <color name="config_udfpsColor">#ccccac</color>
-
 </resources>
